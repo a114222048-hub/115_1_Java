@@ -8,4 +8,8 @@ public class StandardRover extends Rover {
     }
 
     // TODO 1：自行覆寫探索產量方法。一般車每次探索取得 2 份。
+    @Override
+    protected int exploreYield() {
+        return 2;
+    }
 }

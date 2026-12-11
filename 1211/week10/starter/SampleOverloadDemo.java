@@ -10,6 +10,15 @@ public class SampleOverloadDemo {
         mission.run(new int[] {1, 1, 2});
 
         // TODO 4：建立同一台車的介面參考，依講義 C 的順序寫六個呼叫。
-        System.out.println("尚未完成");
+        SampleSource source = rover;
+        SampleTray tray = new SampleTray(4);
+        SampleTray empty = new SampleTray(0);
+
+        SampleReport.print("重型探測車", rover);
+        SampleReport.print("重型探測車", source);
+        SampleReport.print("樣本盒", tray);
+        SampleReport.print("空盒", empty);
+        SampleReport.print("手動清點", 7);
+        SampleReport.print("手動清點", 0);
     }
 }

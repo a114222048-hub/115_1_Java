@@ -12,6 +12,8 @@ public class SampleReportDemo {
         SampleTray empty = new SampleTray(0);
 
         // TODO 4：以同一報表方法讀取 heavy、tray、empty，然後移除提示。
-        System.out.println("尚未完成");
+        SampleReport.print("重型探測車", heavy);
+        SampleReport.print("樣本盒", tray);
+        SampleReport.print("空盒", empty);
     }
 }

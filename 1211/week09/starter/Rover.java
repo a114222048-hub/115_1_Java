@@ -4,7 +4,7 @@
 // 建構契約保持 energy 0..20、samples >= 0，不自動修正契約外參數。
 // TODO 2：完成 StandardRover 的覆寫後，將 Rover 與產量方法改為抽象。
 // TODO 3b：宣告實作 SampleSource，讓編譯器檢查既有樣本讀取方法。
-public class Rover {
+public abstract class Rover implements SampleSource {
     // energy：目前能源格數（0～20）。
     private int energy;
     // samples：目前已收集的樣本數，達到 5 份就算任務成功。
@@ -70,9 +70,7 @@ public class Rover {
     // exploreYield：回傳「探索一次得到幾份樣本」。
     // 只回產量。扣能源、加樣本、計次由探索流程處理。
     // TODO 2：把暫用的預設產量換成抽象方法宣告。
-    protected int exploreYield() {
-        return 2;
-    }
+    protected abstract int exploreYield();
 
     // explore：探索。用 spendEnergy 扣 6 格，成功才加樣本並計一次行動；能源不足回「能源不足」。
     // 加幾份樣本由 exploreYield() 決定，所以會依實際車種而不同。

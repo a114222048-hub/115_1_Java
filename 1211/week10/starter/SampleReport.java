@@ -10,5 +10,17 @@ public class SampleReport {
     }
 
     // TODO 1：新增 Rover 版的詳報，讀取樣本數與能源。
+    public static void print(String label, Rover rover) {
+        System.out.println(label + " 樣本數=" + rover.getSamples() + " 能源=" + rover.getEnergy());
+    }
+
     // TODO 3：新增 int 版，並由共用報表轉交相同的輸出格式。
+    public static void print(String label, int count) {
+        print(label, new SampleSource() {
+            @Override
+            public int getSamples() {
+                return count;
+            }
+        });
+    }
 }

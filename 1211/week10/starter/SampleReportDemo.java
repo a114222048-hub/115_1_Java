@@ -13,7 +13,8 @@ public class SampleReportDemo {
         SampleTray empty = new SampleTray(0);
 
         // TODO 2：先用原呼叫觀察變化，再依共用報表規格修正。
-        SampleReport.print("重型探測車", heavy);
+        SampleSource source = heavy;
+        SampleReport.print("重型探測車", source);
         SampleReport.print("樣本盒", tray);
         SampleReport.print("空盒", empty);
     }

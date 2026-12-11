@@ -3,4 +3,5 @@
 // 作用：讓探測車與樣本盒這兩種沒有繼承關係的類別，都能交給同一個報表方法。
 // TODO 3a：依報表需求宣告共同的讀取方法。
 public interface SampleSource {
+    int getSamples();
 }
